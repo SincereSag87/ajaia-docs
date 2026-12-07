@@ -1,0 +1,5 @@
+fastapi
+uvicorn
+sqlalchemy>=2,<3
+python-multipart
+psycopg[binary]>=3,<4

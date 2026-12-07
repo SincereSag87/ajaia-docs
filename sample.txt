@@ -1,0 +1,3 @@
+Ajaia Docs import test.
+
+This file should become a new editable document.
